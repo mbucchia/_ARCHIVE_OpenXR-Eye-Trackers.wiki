@@ -49,7 +49,13 @@ namespace UnityEngine.XR.OpenXR.Features.OpenXREyeTrackers
 
   ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/4c65524e-8f09-47df-980f-495d516bfe4b)
 
-5) Create an empty GameObject under your XRRig and add the 'Tracked Post Driver (Input System)' component. Configure the component to take 'Position Input' from the source `<EyeGaze>/pose/position` and 'Rotation Input` from the source `<EyeGaze>/pose/rotation`. Refer to the [Eye Gaze Interaction](https://docs.unity3d.com/Packages/com.unity.xr.openxr@1.0/manual/features/eyegazeinteraction.html) documentation.
+5) Create an empty GameObject under your XRRig and add the 'Tracked Post Driver (Input System)' component. Configure the component to take 'Position Input' from the source `<EyeGaze>/pose/position` and 'Rotation Input from the source `<EyeGaze>/pose/rotation`. Refer to the [Eye Gaze Interaction](https://docs.unity3d.com/Packages/com.unity.xr.openxr@1.0/manual/features/eyegazeinteraction.html) documentation.
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/b03411f4-9fe7-4839-88dc-b1386b553882)
+
+6) Create a 3D Object (eg: Cube) under the GameObject created above, and add a transform position of Z=10. This will put the cube following your gaze in front of the camera.
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/bcfd9558-6786-4b57-83f6-27c3e86b80c3)
 
 # Fallback to runtime support
 
