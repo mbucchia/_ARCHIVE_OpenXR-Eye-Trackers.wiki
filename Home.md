@@ -48,7 +48,13 @@ Run the installer and follow the instructions to complete the installation.
 
 You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Eye-Trackers' from there.
 
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/1c01bb66-cfea-422c-b4d8-e29c2e3938ef)
+
 # Troubleshooting
+
+You can use the 'OpenXR Eye Trackers Test Application' from 'Start Menu' in order to test the functionality of your eye trackers.
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/b6df24fb-05c3-4f10-863c-628dc0b3d1a7)
 
 The log file can be found at `%LocalAppData%\OpenXR-Eye-Trackers\OpenXR-Eye-Trackers.log`. Please review the log file for error messages that may clue about the issue.
 
