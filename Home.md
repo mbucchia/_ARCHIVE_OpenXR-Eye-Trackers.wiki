@@ -20,7 +20,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | _OpenXR-Eye-Trackers_ |
 | [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | _OpenXR-Eye-Trackers_ |
 | Varjo Aero/VR-3/XR-3 | Varjo | Varjo Base - No need for _OpenXR-Eye-Trackers_ |
-| [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | _OpenXR-Eye-Trackers_ |
+| [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | _OpenXR-Eye-Trackers_ |
 | Pimax Crystal | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR| _OpenXR-Eye-Trackers_ |
 | Pimax 5K/8K w Droolon Pi1 | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
@@ -51,7 +51,7 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
-- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
+- [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 
 ## Removal
 
