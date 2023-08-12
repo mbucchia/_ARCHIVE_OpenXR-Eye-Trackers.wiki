@@ -17,15 +17,15 @@ Before installing, carefully the tables below to understand if your headset is s
 
 | Headset | OpenXR runtime | Supported by? |
 | --- | --- | --- |
-| HP Reverb G2 Omnicept | Windows Mixed Reality | _OpenXR-Eye-Trackers_ |
-| HP Reverb G2 Omnicept | SteamVR | _OpenXR-Eye-Trackers_ |
+| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | _OpenXR-Eye-Trackers_ |
+| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | _OpenXR-Eye-Trackers_ |
 | Varjo Aero/VR-3/XR-3 | Varjo | Varjo Base - No need for _OpenXR-Eye-Trackers_ |
-| Varjo Aero/VR-3/XR-3 | SteamVR | _OpenXR-Eye-Trackers_ |
+| [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | _OpenXR-Eye-Trackers_ |
 | Pimax Crystal | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
-| Pimax Crystal | SteamVR| _OpenXR-Eye-Trackers_ |
+| [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR| _OpenXR-Eye-Trackers_ |
 | Pimax 5K/8K w Droolon Pi1 | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
 | Pimax 5K/8K w Droolon Pi1 | SteamVR | Not supported |
-| Meta Quest Pro | Oculus | _OpenXR-Eye-Trackers_ | 
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus | _OpenXR-Eye-Trackers_ | 
 | Meta Quest Pro | SteamVR or Virtual Desktop | Not supported |
 | Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ |
 | Pico Neo Pro 3/4 | SteamVR | Not supported |
@@ -36,6 +36,8 @@ Before installing, carefully the tables below to understand if your headset is s
 
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
 
+**YOU MUST COMPLETE ALL THE STEPS BELOW - IN ADDITION TO INSTALLING THE TOOL, YOU MUST FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR HEADSET**
+
 **Quick download link:** [OpenXR-Eye-Trackers-1.0.0.msi](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases/download/1.0.0/OpenXR-Eye-Trackers-1.0.0.msi)
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases). Find the installer program under **Assets**, file `OpenXR-Eye-Trackers-<version>.msi`.
@@ -43,6 +45,13 @@ Download the latest version from the [Releases page](https://github.com/mbucchia
 You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
 Run the installer and follow the instructions to complete the installation.
+
+Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
+
+- [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept)
+- [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Pimax Crystal](../wiki/Pimax-Crystal)
+- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 
 ## Removal
 
