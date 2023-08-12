@@ -11,3 +11,9 @@
 - Ensure that your eye tracker is calibrated. In the 'Headset' tab, under 'Foveated Rendering', make sure to select a method for using calibration.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/86b86d4c-1646-4ab5-861b-39ae899db0bc)
+
+---
+
+You can now test the functionality of your eye trackers with the 'OpenXR Eye Trackers Test Application' from 'Start Menu'.
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/b6df24fb-05c3-4f10-863c-628dc0b3d1a7)
