@@ -11,3 +11,9 @@
 - Run the 'HP Omnicept Eye Tracking Calibration' from 'Start Menu'.
 
   ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/1c19aeb8-c3b9-449a-9e71-3ce471e2fdea)
+
+---
+
+You can now test the functionality of your eye trackers with the 'OpenXR Eye Trackers Test Application' from 'Start Menu'.
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/b6df24fb-05c3-4f10-863c-628dc0b3d1a7)
