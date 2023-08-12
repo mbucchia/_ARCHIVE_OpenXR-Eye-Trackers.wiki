@@ -1,6 +1,55 @@
 # Integrating to your project as an explicit OpenXR API layer
 
-_Coming soon_
+Here we show how a developer could integrate eye tracking support into their Unity application, and ship it with the _OpenXR-Eye-Trackers_ API layer.
+
+1) Add the OpenXR feature to load the API layer. Create a C# script with the following content:
+
+```cs
+using System;
+using System.IO;
+using UnityEditor;
+
+#if UNITY_EDITOR
+using UnityEditor.XR.OpenXR.Features;
+#endif
+
+namespace UnityEngine.XR.OpenXR.Features.OpenXREyeTrackers
+{
+#if UNITY_EDITOR
+    [OpenXRFeature(UiName = "OpenXR-Eye-Trackers API layer",
+        BuildTargetGroups = new[] { BuildTargetGroup.Standalone, BuildTargetGroup.WSA },
+        Company = "Unity",
+        Desc = "Enables the OpenXR-Eye-Trackers API layer.",
+        DocumentationLink = "",
+        FeatureId = "com.unity.openxr.features.openxr_eye_trackers",
+        OpenxrExtensionStrings = "",
+        Version = "1")]
+#endif
+    public class OpenXREyeTrackersFeature : OpenXRFeature
+    {
+        protected override IntPtr HookGetInstanceProcAddr(IntPtr func)
+        {
+            Environment.SetEnvironmentVariable("XR_ENABLE_API_LAYERS", "XR_APILAYER_MBUCCHIA_eye_trackers");
+            Environment.SetEnvironmentVariable("XR_API_LAYER_PATH", Path.Combine(Application.dataPath, "API-Layers"));
+            return base.HookGetInstanceProcAddr(func);
+        }
+    }
+}
+```
+
+2) Copy the content of the `DeveloperPackage.zip` (to be found in the [Releases](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases)) to your `Assets` folder, under `API-Layers`:
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/101fbc19-eee9-45b9-8e2d-4d0c9ae23085)
+
+3) Enable the feature in the 'Project Settings' -> 'XR Plug-in Management' -> 'OpenXR':
+ 
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/d9c845fb-66a8-4393-ad58-61beb0659cd7)
+
+4) Add the 'Eye Gaze Interaction Profile' to the project:
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/4c65524e-8f09-47df-980f-495d516bfe4b)
+
+5) Create an empty GameObject under your XRRig and add the 'Tracked Post Driver (Input System)' component. Configure the component to take 'Position Input' from the source `<EyeGaze>/pose/position` and 'Rotation Input` from the source `<EyeGaze>/pose/rotation`. Refer to the [Eye Gaze Interaction](https://docs.unity3d.com/Packages/com.unity.xr.openxr@1.0/manual/features/eyegazeinteraction.html) documentation.
 
 # Fallback to runtime support
 
