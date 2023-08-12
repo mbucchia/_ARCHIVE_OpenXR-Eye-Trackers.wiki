@@ -57,6 +57,8 @@ namespace UnityEngine.XR.OpenXR.Features.OpenXREyeTrackers
 
   ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/bcfd9558-6786-4b57-83f6-27c3e86b80c3)
 
+You are now ready to ship your application with eye tracking support that will work on HP Reverb G2 Omnicept, Varjo Aero, Meta Quest Pro, Pimax Crystal and Vive Pro Eye!
+
 # Fallback to runtime support
 
 If the API layer detects that any upstream API layer and/or the OpenXR runtime is advertising its own support for `XR_EXT_eye_gaze_interaction`, the API layer will enter passthrough mode and give precedence to that implementation of the extension.
