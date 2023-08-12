@@ -63,7 +63,7 @@ You are now ready to ship your application with eye tracking support that will w
 
 If the API layer detects that any upstream API layer and/or the OpenXR runtime is advertising its own support for `XR_EXT_eye_gaze_interaction`, the API layer will enter passthrough mode and give precedence to that implementation of the extension.
 
-The exception to this rule is with the Windows Mixed Reality runtime, where `XR_EXT_eye_gaze_interaction` but not functional.
+The exception to this rule is with the Windows Mixed Reality runtime, where `XR_EXT_eye_gaze_interaction` is not functional.
 
 # OpenXR Conformance
 
