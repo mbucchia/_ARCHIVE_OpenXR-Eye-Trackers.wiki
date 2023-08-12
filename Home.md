@@ -29,3 +29,35 @@ Before installing, carefully the tables below to understand if your headset is s
 | Meta Quest Pro | SteamVR or Virtual Desktop | Not supported |
 | Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ |
 | Pico Neo Pro 3/4 | SteamVR | Not supported |
+
+# Setup
+
+## Download & installation
+
+**PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
+
+**Quick download link:** [OpenXR-Eye-Trackers-1.0.0.msi](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases/download/1.0.0/OpenXR-Eye-Trackers-1.0.0.msi)
+
+Download the latest version from the [Releases page](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases). Find the installer program under **Assets**, file `OpenXR-Eye-Trackers-<version>.msi`.
+
+You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
+Run the installer and follow the instructions to complete the installation.
+
+## Removal
+
+You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Eye-Trackers' from there.
+
+# Troubleshooting
+
+The log file can be found at `%LocalAppData%\OpenXR-Eye-Trackers\OpenXR-Eye-Trackers.log`. Please review the log file for error messages that may clue about the issue.
+
+You may file an [issue](https://github.com/mbucchia/OpenXR-Eye-Trackers/issues) to report a problem or ask a question.
+
+**IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
+
+# Donate
+
+Donations are welcome and totally optional. Please use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) to make one-time or recurring donations!
+
+Thank you!
