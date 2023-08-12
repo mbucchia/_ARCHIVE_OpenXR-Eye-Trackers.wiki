@@ -25,3 +25,9 @@
 - Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
+
+---
+
+You can now test the functionality of your eye trackers with the 'OpenXR Eye Trackers Test Application' from 'Start Menu'.
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/b6df24fb-05c3-4f10-863c-628dc0b3d1a7)
