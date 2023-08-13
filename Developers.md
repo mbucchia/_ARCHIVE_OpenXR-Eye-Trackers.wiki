@@ -1,6 +1,6 @@
 # Integrating to your project as an explicit OpenXR API layer
 
-Here we show how a developer could integrate eye tracking support into their Unity application, and ship it with the _OpenXR-Eye-Trackers_ API layer.
+Here we show how a developer could integrate eye tracking support into their Unity application, and ship it with the _OpenXR-Eye-Trackers_ API layer. Similar ideas can be applied to any other middleware or game engine.
 
 1) Add the OpenXR feature to load the API layer. Create a C# script with the following content:
 
