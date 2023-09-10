@@ -26,9 +26,15 @@ Before installing, carefully the tables below to understand if your headset is s
 | Pimax 5K/8K w Droolon Pi1 | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
 | Pimax 5K/8K w Droolon Pi1 | SteamVR | Not supported |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus | _OpenXR-Eye-Trackers_ | 
-| Meta Quest Pro | SteamVR or Virtual Desktop | Not supported |
+| Meta Quest Pro | SteamVR (incl Virtual Desktop) | Not supported [1] [3] |
 | Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ |
-| Pico Neo Pro 3/4 | SteamVR | Not supported |
+| Pico Neo Pro 3/4 | SteamVR (incl Virtual Desktop)| Not supported [2] [3] |
+
+[1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
+
+[2] Support in SteamVR for Pico with Streaming Assistant would require Pico to provide a public API to retrieve eye tracking data, which they currently do not offer.
+
+[3] Support with Virtual Desktop for either Oculus or Pico would require Virtual Desktop (Guy Godin) to provide eye tracking data via a side-channel, which is currently not offered.
 
 # Setup
 
