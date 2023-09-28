@@ -1,10 +1,15 @@
-# Instructions for Meta Quest Pro
-
 **In addition to [downloading and installing](../wiki/#download--installation) the _OpenXR-Eye-Trackers_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
+
+**THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK AND VIRTUAL DESKTOP - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
+
+- [Link Cable or Air Link](#with-link-cable-or-air-link)
+- [Virtual Desktop](#with-virtual-desktop)
+
+# With Link Cable or Air Link
 
 ## On the PC
 
-- You must use the Oculus OpenXR support. SteamVR OpenXR (and therefore Virtual Desktop) is not supported, due to the lack of publicly available SDK for Oculus eye tracking. To make sure you are using the Oculus OpenXR runtime, open the _Oculus_ application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
+- You must use the Oculus OpenXR support. To make sure you are using the Oculus OpenXR runtime, open the _Oculus_ application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/f2b704c8-7915-413b-9398-1fa8f88faa8d)
 
@@ -26,7 +31,25 @@
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
 
----
+You are now ready for [testing](#testing-that-it-works).
+
+# With Virtual Desktop
+
+# On the Quest Pro
+
+**YOU MUST USE VIRTUAL DESKTOP 1.29.0 OR HIGHER**
+
+- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
+
+- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward face/eye tracking to PC'.
+
+  ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/2e17d0f8-3a96-44b8-b5da-402388780bbf)
+
+You are now ready for [testing](#testing-that-it-works).
+
+# Testing that it works
 
 You can now test the functionality of your eye trackers with the 'OpenXR Eye Trackers Test Application' from 'Start Menu'.
 
