@@ -1,5 +1,3 @@
-# Instructions for HP Reverb G2 Omnicept
-
 **In addition to [downloading and installing](../wiki/#download--installation) the _OpenXR-Eye-Trackers_ program on your PC, you must complete all of the steps below in order to use eye tracking with your HP Reverb G2 Omnicept!**
 
 - Install the [HP Omnicept Runtime](https://developers.hp.com/omnicept/downloads/hp-omnicept-runtime).
