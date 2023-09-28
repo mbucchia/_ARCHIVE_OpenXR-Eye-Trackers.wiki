@@ -1,5 +1,3 @@
-# Instructions for Pimax Crystal
-
 **In addition to [downloading and installing](../wiki/#download--installation) the _OpenXR-Eye-Trackers_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Pimax Crystal!**
 
 **IF YOU ARE USING PIMAXXR AS YOUR OPENXR RUNTIME INSTEAD OF STEAMVR - YOU DO NOT NEED TO USE OPENXR-EYE-TRACKERS.**
