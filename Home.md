@@ -79,6 +79,14 @@ You may file an [issue](https://github.com/mbucchia/OpenXR-Eye-Trackers/issues) 
 
 **IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
 
+## Special thanks
+
+Thanks to my beta testers for helping throughout development and release (in alphabetical order):
+
+- BARRACUDAS
+- MoleUK
+- [Omniwhatever](https://www.youtube.com/@Omniwhatever)
+
 # Donate
 
 Donations are welcome and totally optional. Please use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) to make one-time or recurring donations!
