@@ -36,6 +36,8 @@ You are now ready for [testing](#testing-that-it-works).
 
 # With Virtual Desktop
 
+IF YOU ARE USING VIRTUALDESKTOXR (VDXR) AS YOUR OPENXR RUNTIME INSTEAD OF STEAMVR - YOU DO NOT NEED TO USE OPENXR-EYE-TRACKERS.
+
 ## On the Quest Pro
 
 **YOU MUST USE VIRTUAL DESKTOP 1.29.0 OR HIGHER**
