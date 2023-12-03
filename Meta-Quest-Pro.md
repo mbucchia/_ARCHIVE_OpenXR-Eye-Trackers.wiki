@@ -66,6 +66,8 @@ You are now ready for [testing](#testing-that-it-works).
 
   ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/93e498dd-e914-4a55-96e1-d86767863180)
 
+You are now ready for [testing](#testing-that-it-works).
+
 # Testing that it works
 
 You can now test the functionality of your eye trackers with the 'OpenXR Eye Trackers Test Application' from 'Start Menu'.
