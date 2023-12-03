@@ -1,9 +1,10 @@
 **In addition to [downloading and installing](../wiki/#download--installation) the _OpenXR-Eye-Trackers_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
 
-**THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK AND VIRTUAL DESKTOP - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
+**THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK, STEAM LINK AND VIRTUAL DESKTOP - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
 - [Link Cable or Air Link](#with-link-cable-or-air-link)
 - [Virtual Desktop](#with-virtual-desktop)
+- [Steam Link](#with-steam-link)
 
 # With Link Cable or Air Link
 
@@ -48,6 +49,10 @@ You are now ready for [testing](#testing-that-it-works).
   ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/2e17d0f8-3a96-44b8-b5da-402388780bbf)
 
 You are now ready for [testing](#testing-that-it-works).
+
+# With Steam Link
+
+Coming Soon!
 
 # Testing that it works
 
