@@ -36,7 +36,7 @@ You are now ready for [testing](#testing-that-it-works).
 
 # With Virtual Desktop
 
-# On the Quest Pro
+## On the Quest Pro
 
 **YOU MUST USE VIRTUAL DESKTOP 1.29.0 OR HIGHER**
 
