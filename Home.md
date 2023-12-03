@@ -28,7 +28,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus | _OpenXR-Eye-Trackers_ | 
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Virtual Desktop) | _OpenXR-Eye-Trackers_ | 
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Steam Link) | _Coming soon_ | 
-| Meta Quest Pro | SteamVR (Other) | Not supported [1] |
+| Meta Quest Pro | SteamVR (Oculus Link) | Not supported [1] |
 | Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ |
 | Pico Neo Pro | SteamVR (Streaming Assistant)| Not supported [2] |
 | Pico Neo Pro | SteamVR (Virtual Desktop)| Not supported [3] |
