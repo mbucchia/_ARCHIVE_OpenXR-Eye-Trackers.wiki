@@ -22,14 +22,14 @@ Before installing, carefully the tables below to understand if your headset is s
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Virtual Desktop) | _OpenXR-Eye-Trackers_ | 
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Steam Link) | _Coming soon_ | 
 | Meta Quest Pro | SteamVR (Oculus Link) | Not supported [1] |
-| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | _OpenXR-Eye-Trackers_ |
-| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | _OpenXR-Eye-Trackers_ |
-| Varjo Aero/VR-3/XR-3 | Varjo | Varjo Base - No need for _OpenXR-Eye-Trackers_ |
-| [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | _OpenXR-Eye-Trackers_ |
 | Pimax Crystal | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR| _OpenXR-Eye-Trackers_ |
 | Pimax 5K/8K w Droolon Pi1 | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
 | Pimax 5K/8K w Droolon Pi1 | SteamVR | Not supported |
+| Varjo Aero/VR-3/XR-3 | Varjo | Varjo Base - No need for _OpenXR-Eye-Trackers_ |
+| [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | _OpenXR-Eye-Trackers_ |
+| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | _OpenXR-Eye-Trackers_ |
+| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | _OpenXR-Eye-Trackers_ |
 | Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ |
 | Pico Neo Pro | SteamVR (Streaming Assistant)| Not supported [2] |
 | Pico Neo Pro | SteamVR (Virtual Desktop)| Not supported [3] |
