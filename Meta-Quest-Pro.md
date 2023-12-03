@@ -70,6 +70,8 @@ You are now ready for [testing](#testing-that-it-works).
 
 # Testing that it works
 
+**NOTE: AS OF 12/2/2023, THE TEST APPLICATION IS BROKEN ON STEAM LINK**, this is due to a bug in Steam Link itself and that is unrelated to eye tracking. The eye tracking is working in other applications however.
+
 You can now test the functionality of your eye trackers with the 'OpenXR Eye Trackers Test Application' from 'Start Menu'.
 
   ![image](https://github.com/mbucchia/OpenXR-Eye-Trackers/assets/69611560/b6df24fb-05c3-4f10-863c-628dc0b3d1a7)
