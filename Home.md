@@ -45,7 +45,7 @@ Before installing, carefully the tables below to understand if your headset is s
 
 [3] Support with Virtual Desktop for Pico is planned according to Guy Godin but blocked on Pico providing support on the device.
 
-[4] A robust alternative to the VIVE Console is DragonDreams's [OpenXR Layer VIVE SDK](https://dragondreams.ch/index.php/openxr-layer-vive-sdk/).
+[4] A robust alternative to the VIVE Console eye tracking support is DragonDreams's [OpenXR Layer VIVE SDK](https://dragondreams.ch/index.php/openxr-layer-vive-sdk/).
 
 # Setup
 
