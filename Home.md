@@ -35,17 +35,20 @@ Before installing, carefully the tables below to understand if your headset is s
 | [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | _OpenXR-Eye-Trackers_ |
 | [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | _OpenXR-Eye-Trackers_ |
 | [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | _OpenXR-Eye-Trackers_ |
-| Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ [4] |
-| Pico Neo Pro | SteamVR (Streaming Assistant)| Not supported [2] |
-| Pico Neo Pro | SteamVR (Virtual Desktop)| Not supported [3] |
+| Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ [2] |
+| Pico Neo Pro | SteamVR (Streaming Assistant)| Not supported [3] |
+| Pico Neo Pro | SteamVR (Virtual Desktop)| Not supported [4] |
+| PlayStation 2 VR | SteamVR | Not supported [5]
 
 [1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
 
-[2] Support in SteamVR for Pico with Streaming Assistant would require Pico to provide a public API to retrieve eye tracking data, which they currently do not offer.
+[2] A robust alternative to the VIVE Console eye tracking support is DragonDreams's [OpenXR Layer VIVE SDK](https://dragondreams.ch/index.php/openxr-layer-vive-sdk/).
 
-[3] Support with Virtual Desktop for Pico is planned according to Guy Godin but blocked on Pico providing support on the device.
+[3] Support in SteamVR for Pico with Streaming Assistant would require Bytedance to provide a public API to retrieve eye tracking data, which they currently do not offer.
 
-[4] A robust alternative to the VIVE Console eye tracking support is DragonDreams's [OpenXR Layer VIVE SDK](https://dragondreams.ch/index.php/openxr-layer-vive-sdk/).
+[4] Support with Virtual Desktop for Pico would require Bytedance to provide OpenXR support on the device, which they currently do not offer.
+
+[5] Support in SteamVR for PlayStation 2 VR would require Sony to provide a public API to retrieve eye tracking data, which they currently do not offer.
 
 # Setup
 
