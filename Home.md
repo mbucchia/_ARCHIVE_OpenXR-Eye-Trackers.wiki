@@ -1,4 +1,12 @@
-# OpenXR Eye Trackers
+# OpenXR Eye Trackers (Deprecated)
+
+> [!WARNING]
+> IF YOU ARE READING THIS IN 2025 OR AFTER - NOTE THAT THIS TOOL IS NO LONGER RELEVANT.
+> 
+> Most OpenXR runtimes now support [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction), including SteamVR OpenXR.
+> 
+> If you are an OpenXR runtime developer, you may look at this implementation for inspiration. If you are a SteamVR driver developer, you may look at [this other project](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/tree/main) for an example of how to pass eye tracking data to SteamVR.
+
 
 This software enables the use of eye trackers in HP Reverb G2 Omnicept, Meta Quest Pro, Varjo Aero and Pimax Crystal by OpenXR applications, via the [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction) extension.
 
@@ -22,13 +30,17 @@ Before installing, carefully the tables below to understand if your headset is s
 
 | Headset | OpenXR runtime | Supported by? |
 | --- | --- | --- |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus | _OpenXR-Eye-Trackers_ | 
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus | Meta >= v76 - No need for _OpenXR-Eye-Trackers_ | 
 | Meta Quest Pro | VirtualDesktopXR (VDXR) | VDXR - No need for _OpenXR-Eye-Trackers_ | 
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Virtual Desktop) | _OpenXR-Eye-Trackers_ | 
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Steam Link) | _OpenXR-Eye-Trackers_ | 
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Steam Link) | SteamVR >= 2.8.3 - No need for _OpenXR-Eye-Trackers_| 
 | Meta Quest Pro | SteamVR (Oculus Link) | Not supported [1] |
 | Pimax Crystal | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
-| [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR| _OpenXR-Eye-Trackers_ |
+| Pimax Crystal | Pimax Play OpenXR | Pimax Play OpenXR - No need for _OpenXR-Eye-Trackers_ |
+| [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR | _OpenXR-Eye-Trackers_ |
+| Pimax Crystal Super | PimaxXR | Not supported |
+| Pimax Crystal Super | Pimax Play OpenXR | Pimax Play OpenXR - No need for _OpenXR-Eye-Trackers_ |
+| Pimax Crystal Super | SteamVR | Not supported |
 | Pimax 5K/8K w Droolon Pi1 | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
 | Pimax 5K/8K w Droolon Pi1 | SteamVR | Not supported |
 | Varjo Aero/VR-3/XR-3 | Varjo | Varjo Base - No need for _OpenXR-Eye-Trackers_ |
@@ -38,7 +50,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ [2] |
 | Pico Neo Pro | SteamVR (Streaming Assistant)| Not supported [3] |
 | Pico Neo Pro | SteamVR (Virtual Desktop)| Not supported [4] |
-| PlayStation 2 VR | SteamVR | Not supported [5]
+| PlayStation 2 VR | SteamVR | Not supported [5] |
 
 [1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
 
