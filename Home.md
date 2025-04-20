@@ -3,7 +3,7 @@
 > [!WARNING]
 > IF YOU ARE READING THIS IN 2025 OR AFTER - NOTE THAT THIS TOOL IS NO LONGER RELEVANT.
 > 
-> Most OpenXR runtimes now support [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction), including SteamVR OpenXR.
+> Most OpenXR runtimes now support [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction), including SteamVR OpenXR. You do not need this API layer anymore.
 > 
 > If you are an OpenXR runtime developer, you may look at this implementation for inspiration. If you are a SteamVR driver developer, you may look at [this other project](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/tree/main) for an example of how to pass eye tracking data to SteamVR.
 
