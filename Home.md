@@ -84,6 +84,7 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
 
 ## Removal
 
