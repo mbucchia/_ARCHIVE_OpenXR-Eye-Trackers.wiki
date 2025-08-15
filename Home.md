@@ -70,7 +70,7 @@ Before installing, carefully the tables below to understand if your headset is s
 
 **YOU MUST COMPLETE ALL THE STEPS BELOW - IN ADDITION TO INSTALLING THE TOOL, YOU MUST FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR HEADSET**
 
-**Quick download link:** [OpenXR-Eye-Trackers-1.2.0.msi](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases/download/1.2.0/OpenXR-Eye-Trackers-1.2.0.msi)
+**Quick download link:** [OpenXR-Eye-Trackers-1.2.0.msi](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases/download/1.2.2/OpenXR-Eye-Trackers-1.2.2.msi)
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/OpenXR-Eye-Trackers/releases). Find the installer program under **Assets**, file `OpenXR-Eye-Trackers-<version>.msi`.
 
