@@ -11,8 +11,10 @@
 
 This software enables the use of eye trackers in HP Reverb G2 Omnicept, Meta Quest Pro, PlayStation VR2, Varjo Aero and Pimax Crystal by OpenXR applications, via the [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction) extension.
 
-A couple of examples of applications relying on OpenXR eye gaze interaction support and that can now be enabled on many headsets with _OpenXR-Eye-Trackers_:
+Some examples of applications relying on OpenXR eye gaze interaction support and that can now be enabled on many headsets with _OpenXR-Eye-Trackers_:
 
+- Microsoft Flight Simulator 2024 (Dynamic Foveated Rendering)
+- iRacing (Dynamic Foveated Rendering)
 - [Quad Views foveated fendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki)
 - [OpenXR Toolkit dynamic foveated rendering](https://mbucchia.github.io/OpenXR-Toolkit/)
 
