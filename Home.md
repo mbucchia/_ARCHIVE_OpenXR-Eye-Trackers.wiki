@@ -1,14 +1,14 @@
 # OpenXR Eye Trackers (Deprecated)
 
 > [!WARNING]
-> IF YOU ARE READING THIS IN 2025 OR AFTER - NOTE THAT THIS TOOL IS NO LONGER RELEVANT.
+> IF YOU ARE READING THIS IN SEPTEMBER 2025 OR AFTER - NOTE THAT THIS TOOL IS NO LONGER RELEVANT.
 > 
 > Most OpenXR runtimes now support [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction), including SteamVR OpenXR. You do not need this API layer anymore.
 > - Quest Pro (through SteamLink) works out-of-the-box!
 > - PSVR2 (through PSVR2 Toolkit) works out-of-the-box!
 > - HP Reverb G2 Omnicept (through Oasis) works out-of-the-box!
 > 
-> If you are an OpenXR runtime developer, you may look at this implementation for inspiration. If you are a SteamVR driver developer, you may look at [this other project](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/tree/main) for an example of how to pass eye tracking data to SteamVR.
+> If you are an OpenXR runtime developer, you may look at this implementation for inspiration. If you are a SteamVR driver developer, please use the new `IVRDriverInput` APIs to pass eye tracking data.
 
 This software enables the use of eye trackers in HP Reverb G2 Omnicept, Meta Quest Pro, PlayStation VR2, Varjo Aero and Pimax Crystal by OpenXR applications, via the [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction) extension.
 
