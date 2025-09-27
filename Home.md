@@ -55,7 +55,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | Vive Pro Eye | SteamVR | VIVE Console - No need for _OpenXR-Eye-Trackers_ [2] |
 | Pico Neo Pro | SteamVR (Streaming Assistant)| Not supported [3] |
 | Pico Neo Pro | SteamVR (Virtual Desktop)| Not supported [4] |
-| [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR | _OpenXR-Eye-Trackers_ [5] |
+| [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR | [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) >= 0.1.2 - No need for _OpenXR-Eye-Trackers_ |
 
 [1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
 
@@ -64,8 +64,6 @@ Before installing, carefully the tables below to understand if your headset is s
 [3] Support in SteamVR for Pico with Streaming Assistant would require Bytedance to provide a public API to retrieve eye tracking data, which they currently do not offer.
 
 [4] Support with Virtual Desktop for Pico would require Bytedance to provide OpenXR support on the device, which they currently do not offer.
-
-[5] Supported with PlayStation VR 2 through [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main).
 
 # Setup
 
