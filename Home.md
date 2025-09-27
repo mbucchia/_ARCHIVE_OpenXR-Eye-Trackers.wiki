@@ -37,7 +37,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | Meta Quest Pro | Oculus | Meta >= v76 - No need for _OpenXR-Eye-Trackers_ | 
 | Meta Quest Pro | VirtualDesktopXR (VDXR) | VDXR - No need for _OpenXR-Eye-Trackers_ | 
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Virtual Desktop) | _OpenXR-Eye-Trackers_ | 
-| Meta Quest Pro | SteamVR (Steam Link) | SteamVR >= 2.8.3 - No need for _OpenXR-Eye-Trackers_| 
+| Meta Quest Pro | SteamVR (Steam Link) | SteamVR - No need for _OpenXR-Eye-Trackers_ | 
 | Meta Quest Pro | SteamVR (Oculus Link) | Not supported [1] |
 | Pimax Crystal | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
 | Pimax Crystal | Pimax Play OpenXR | Pimax Play OpenXR - No need for _OpenXR-Eye-Trackers_ |
@@ -56,6 +56,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | Pico Neo Pro | SteamVR (Streaming Assistant)| Not supported [3] |
 | Pico Neo Pro | SteamVR (Virtual Desktop)| Not supported [4] |
 | [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR | [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) >= 0.1.2 - No need for _OpenXR-Eye-Trackers_ |
+| Bigscreen Beyond 2e | SteamVR | SteamVR - No need for _OpenXR-Eye-Trackers_ |
 
 [1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
 
