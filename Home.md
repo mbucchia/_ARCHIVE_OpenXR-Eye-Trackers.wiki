@@ -60,7 +60,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR | No | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) >= 0.1.2 |
 | Samsung Galaxy XR | VirtualDesktopXR (VDXR) | No | |
 | Samsung Galaxy XR | SteamVR (Virtual Desktop) | No | | 
-| Samsung Galaxy XR | SteamVR (PC Connect) | No | Not supported by Samsung |
+| Samsung Galaxy XR | SteamVR (Galaxy Link) | No | Not supported by Samsung |
 | Varjo Aero/VR-3/XR-3 | Varjo | No | |
 | [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | Yes | |
 | Vive Pro Eye | SteamVR | No | Requires VIVE Console or DragonDreams's [OpenXR Layer VIVE SDK](https://dragondreams.ch/index.php/openxr-layer-vive-sdk/) |
