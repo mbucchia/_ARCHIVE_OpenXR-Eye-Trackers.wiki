@@ -57,7 +57,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | Play For Dream MR | SteamVR (Virtual Desktop) | No | | 
 | Play For Dream MR | SteamVR (Steam Link) | No | | 
 | Play For Dream MR | SteamVR (PCVR Stream) | No | Not supported by Play For Dream |
-| [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR | No | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) >= 0.1.2 |
+| PlayStation VR2 | SteamVR | No | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) >= 0.1.2 |
 | Samsung Galaxy XR | VirtualDesktopXR (VDXR) | No | |
 | Samsung Galaxy XR | SteamVR (Virtual Desktop) | No | | 
 | Samsung Galaxy XR | SteamVR (Galaxy Link) | No | Not supported by Samsung |
@@ -84,10 +84,8 @@ Run the installer and follow the instructions to complete the installation.
 Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
 - [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept)
-- [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
 
 ## Removal
 
