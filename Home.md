@@ -33,12 +33,18 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 Before installing, carefully the tables below to understand if your headset is supported and whether you need _OpenXR-Eye-Trackers_ for the eye tracker to work:
 
 | Headset | OpenXR runtime | Require OpenXR-Eye-Trackers? | Note |
-| --- | --- | --- |
+| --- | --- | --- | --- |
+| Bigscreen Beyond 2e | SteamVR | No | Follow [Bigscreen Beyond 2e Eyetracking Setup](https://store.bigscreenvr.com/blogs/beyond/beyond-2e-eyetracking-setup-guide-with-vrchat?srsltid=AfmBOoq8jFUG2IV4pupuDo4QtESRvycNAjm5u85OMA9CAGz-O3HJ5Gq2) |
+| HP Reverb G2 Omnicept | [Oasis for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | No | |
+| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | Yes | |
+| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | Yes | |
 | Meta Quest Pro | Oculus | No | Requires Meta Developer Mode | 
 | Meta Quest Pro | VirtualDesktopXR (VDXR) | No | | 
 | Meta Quest Pro | SteamVR (Virtual Desktop) | No | | 
 | Meta Quest Pro | SteamVR (Steam Link) | No | | 
 | Meta Quest Pro | SteamVR (Oculus Link) | No | Not supported by Meta |
+| Pico Neo Pro | SteamVR (Streaming Assistant)| No | Not supported by Bytedance |
+| Pico Neo Pro | SteamVR (Virtual Desktop)| No| Not supported by Bytedance |
 | Pimax Crystal | PimaxXR | No | |
 | Pimax Crystal | Pimax Play OpenXR | No | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR | Yes | |
@@ -47,18 +53,17 @@ Before installing, carefully the tables below to understand if your headset is s
 | Pimax Crystal Super | SteamVR | No | Not supported by Pimax |
 | Pimax 5K/8K w Droolon Pi1 | PimaxXR | No | |
 | Pimax 5K/8K w Droolon Pi1 | SteamVR | No | Not supported by Pimax |
+| Play For Dream MR | VirtualDesktopXR (VDXR) | No | |
+| Play For Dream MR | SteamVR (Virtual Desktop) | No | | 
+| Play For Dream MR | SteamVR (Steam Link) | No | | 
+| Play For Dream MR | SteamVR (PCVR Stream) | No | Not supported by Play For Dream |
+| [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR | No | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) >= 0.1.2 |
+| Samsung Galaxy XR | VirtualDesktopXR (VDXR) | No | |
+| Samsung Galaxy XR | SteamVR (Virtual Desktop) | No | | 
+| Samsung Galaxy XR | SteamVR (PC Connect) | No | Not supported by Samsung |
 | Varjo Aero/VR-3/XR-3 | Varjo | No | |
 | [Varjo Aero/VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR | Yes | |
-| HP Reverb G2 Omnicept | [Oasis for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | No | |
-| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | Yes | |
-| [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | Yes | |
-| Vive Pro Eye | SteamVR | No | Requires VIVE Console or 3rd party implementation [1] |
-| Pico Neo Pro | SteamVR (Streaming Assistant)| No | Not supported by Bytedance |
-| Pico Neo Pro | SteamVR (Virtual Desktop)| No| Not supported by Bytedance |
-| [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR | No | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) >= 0.1.2 |
-| Bigscreen Beyond 2e | SteamVR | No | Follow [Bigscreen Beyond 2e Eyetracking Setup](https://store.bigscreenvr.com/blogs/beyond/beyond-2e-eyetracking-setup-guide-with-vrchat?srsltid=AfmBOoq8jFUG2IV4pupuDo4QtESRvycNAjm5u85OMA9CAGz-O3HJ5Gq2) |
-
-[1] A robust alternative to the VIVE Console eye tracking support is DragonDreams's [OpenXR Layer VIVE SDK](https://dragondreams.ch/index.php/openxr-layer-vive-sdk/).
+| Vive Pro Eye | SteamVR | No | Requires VIVE Console or DragonDreams's [OpenXR Layer VIVE SDK](https://dragondreams.ch/index.php/openxr-layer-vive-sdk/) |
 
 # Setup
 
