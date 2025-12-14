@@ -4,9 +4,9 @@
 > IF YOU ARE READING THIS IN SEPTEMBER 2025 OR AFTER - NOTE THAT THIS TOOL IS NO LONGER RELEVANT.
 > 
 > Most OpenXR runtimes now support [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction), including SteamVR OpenXR. You do not need this API layer anymore.
-> - Quest Pro (through SteamLink) works out-of-the-box!
-> - PSVR2 (through PSVR2 Toolkit) works out-of-the-box!
-> - HP Reverb G2 Omnicept (through Oasis) works out-of-the-box!
+> - Quest Pro works out-of-the-box through Virtual Desktop, SteamLink and Quest Link (Developer mode)!
+> - PSVR2 (through [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main)) works out-of-the-box!
+> - HP Reverb G2 Omnicept (through [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/)) works out-of-the-box!
 > 
 > If you are an OpenXR runtime developer, you may look at this implementation for inspiration. If you are a SteamVR driver developer, please use the new `IVRDriverInput` APIs to pass eye tracking data.
 
@@ -36,7 +36,7 @@ Before installing, carefully the tables below to understand if your headset is s
 | --- | --- | --- |
 | Meta Quest Pro | Oculus | Meta >= v76 - No need for _OpenXR-Eye-Trackers_ | 
 | Meta Quest Pro | VirtualDesktopXR (VDXR) | VDXR - No need for _OpenXR-Eye-Trackers_ | 
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR (Virtual Desktop) | _OpenXR-Eye-Trackers_ | 
+| Meta Quest Pro | SteamVR (Virtual Desktop) | Virtual Desktop >= 1.34.14 -  No need for _OpenXR-Eye-Trackers_ | 
 | Meta Quest Pro | SteamVR (Steam Link) | SteamVR - No need for _OpenXR-Eye-Trackers_ | 
 | Meta Quest Pro | SteamVR (Oculus Link) | Not supported [1] |
 | Pimax Crystal | PimaxXR | PimaxXR - No need for _OpenXR-Eye-Trackers_ |
