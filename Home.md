@@ -7,6 +7,7 @@
 > - Quest Pro works out-of-the-box through Virtual Desktop, SteamLink and Quest Link (Developer mode)!
 > - PSVR2 (through [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main)) works out-of-the-box!
 > - HP Reverb G2 Omnicept (through [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/)) works out-of-the-box!
+> - Bigscreen Beyond 2e works out-of-the-box (follow [Dynamic Foveated Rendering with Bigscreen Beyond 2e](https://store.bigscreenvr.com/blogs/beyond/dynamic-foveated-rendering-with-bigscreen-beyond-2e?srsltid=AfmBOoobyj-KXpizTyeKStw5W6Fl9ObnlXA4L9NHJ_d35TMmxABMxprC))
 >
 > This tool only support extremely niche combinations such as Pimax+SteamVR. **YOU MOST LIKELY DO NOT NEED THIS.** 
 >
@@ -36,7 +37,7 @@ Before installing, carefully the tables below to understand if your headset is s
 
 | Headset | OpenXR runtime | Require OpenXR-Eye-Trackers? | Note |
 | --- | --- | --- | --- |
-| Bigscreen Beyond 2e | SteamVR | No | Follow [Bigscreen Beyond 2e Eyetracking Setup](https://store.bigscreenvr.com/blogs/beyond/beyond-2e-eyetracking-setup-guide-with-vrchat?srsltid=AfmBOoq8jFUG2IV4pupuDo4QtESRvycNAjm5u85OMA9CAGz-O3HJ5Gq2) |
+| Bigscreen Beyond 2e | SteamVR | No | Follow [Dynamic Foveated Rendering with Bigscreen Beyond 2e](https://store.bigscreenvr.com/blogs/beyond/dynamic-foveated-rendering-with-bigscreen-beyond-2e?srsltid=AfmBOoobyj-KXpizTyeKStw5W6Fl9ObnlXA4L9NHJ_d35TMmxABMxprC) |
 | HP Reverb G2 Omnicept | [Oasis for Windows Mixed Reality](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | No | |
 | [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | Windows Mixed Reality | Yes | |
 | [HP Reverb G2 Omnicept](../wiki/HP-Reverb-G2-Omnicept) | SteamVR | Yes | |
